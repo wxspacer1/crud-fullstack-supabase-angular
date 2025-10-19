@@ -1,5 +1,8 @@
 Ja avisando que os README são feitos pela IA, para não ter erro de explicação do que fazer corretamente.
 
+Assista ao vídeo de demonstração do projeto no YouTube:
+https://www.youtube.com/watch?v=qd2yFm2UVlc
+
 # Fullstack CRUD – Express + Supabase + Angular Material
 
 Aplicação CRUD de **Produtos**:
