@@ -33,3 +33,4 @@ begin
     create policy "Allow all for anon" on public.products for all using (true) with check (true);
   end if;
 end$$;
+"# crud-fullstack-supabase-angular" 
